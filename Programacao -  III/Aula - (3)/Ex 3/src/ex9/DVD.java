@@ -1,0 +1,15 @@
+package ex9;
+
+public class DVD extends Produto {
+    private int duracao;
+
+    public DVD(String nome, double preco, String codigoBarras, int duracao) {
+        super(nome, preco, codigoBarras);
+        this.duracao = duracao;
+    }
+
+    @Override
+    public String toString() {
+        return super.toString() + " | Duração (min): " + duracao;
+    }
+}
